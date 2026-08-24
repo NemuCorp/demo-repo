@@ -1,34 +1,36 @@
 # DemoRepo
 
-A full-stack e-commerce web application built with React, TypeScript, Go, and PostgreSQL. Browse products, manage a shopping cart, and handle user authentication — all in one clean monorepo.
+A full-stack e-commerce web application built with React, TypeScript, Go, and PostgreSQL. Browse products, manage a shopping cart, and handle user authentication — all in one clean monorepo, wrapped in a polished **'Claude Sunset' glassmorphism UI** (frosted-glass navbar and cards, luminous coral→tangerine→rose gradients over a violet-tinted backdrop, refined Manrope typography, and a full light/dark toggle).
 
 ---
 
 ## Screenshots
 
+Every page below is rendered in the **'Claude Sunset'** design language: translucent frosted-glass surfaces (`backdrop-filter` blur with a 1px glass border), a layered radial-gradient background that glows violet near the top-left, coral near the top-right, and rose at the bottom, accent-gradient primary buttons, gradient-sheen price/stat values, and a sticky glass navbar with a light/dark theme toggle.
+
 ### Home Page — Product Catalog
 
 ![Home Page](screenshots/home.png)
 
-Browse all available products in a responsive grid layout. Each product card shows the name, price, stock status, and an image placeholder.
+Browse all available products in a responsive grid layout. Each product card shows the name, price, stock status, and an image placeholder. The hero banner uses the coral-to-tangerine luminous gradient with blurred radial highlights.
 
 ### Products
 
 ![Products](screenshots/products.png)
 
-The full product catalog rendered in a responsive grid. Each card links to the product's detail page.
+The full product catalog rendered in a responsive grid of frosted-glass cards. Each card links to the product's detail page and offers a gradient one-tap *Add to Cart*.
 
 ### Product Detail Page
 
 ![Product Detail](screenshots/product-detail.png)
 
-View detailed information about a product, including its description, price, stock availability, and an image. Authenticated users can add items to their cart directly from this page.
+View detailed information about a product, including its description, price, stock availability, and an image, on a glass panel with gradient-sheen pricing. Authenticated users can add items to their cart directly from this page.
 
 ### Shopping Cart
 
 ![Cart](screenshots/cart.png)
 
-Review and manage items in your cart. Update quantities or remove items before proceeding to checkout.
+Review and manage items in your cart on translucent glass rows. Update quantities or remove items (with a gradient-sheen total) before proceeding to checkout.
 
 ### Login & Register
 
@@ -36,23 +38,24 @@ Review and manage items in your cart. Update quantities or remove items before p
 |-------|----------|
 | ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
 
-Secure authentication with hashed passwords and session tokens. Users can register a new account or log in with existing credentials.
+Secure authentication with hashed passwords and session tokens, presented on centered frosted-glass form cards. Users can register a new account or log in with existing credentials — in the light or dark theme.
 
 ### Admin Dashboard
 
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
-Administrators can manage products and monitor store-wide analytics from a dedicated admin panel.
+Administrators manage products and monitor store-wide analytics from a dedicated glass admin panel with hover-glow stat cards, a translucent analytics grid, and color-coded event badges (violet logins, tangerine registrations, success/danger cart actions).
 
 ### Admin Product Management
 
 ![Admin Product Management](screenshots/admin-products.png)
 
-Create, edit, and delete product listings from the admin panel.
+Create, edit, and delete product listings from the admin panel atop a glass management form and a translucent product table.
 
 ## Features
 
 ### For Customers
+- **Glassmorphism UI ('Claude Sunset')** — Frosted-glass navbar and cards, luminous coral-to-violet gradients, refined Manrope typography, and a light/dark theme toggle that persists across sessions.
 - **Product Catalog** — Browse all available products with name, price, stock, and images.
 - **Product Details** — View in-depth product information, including descriptions and stock levels.
 - **Shopping Cart** — Add, update, and remove items from a persistent cart tied to your account.
